@@ -1,3 +1,4 @@
+````
 Rode estes comandos para preparar o ambiete.
 npm init -y
 npm i -D typescript @types/node tsx
