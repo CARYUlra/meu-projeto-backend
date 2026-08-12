@@ -56,3 +56,4 @@ npm run dev
 Se tudo estiver correto, o terminal exibirá:
 Servidor rodando em http://localhost:8081
 ````
+<img width="200" height="200" alt="200" src="https://github.com/user-attachments/assets/04c807a0-386f-45a7-9278-28800fc88d8f" /> <img width="200" height="200" alt="200" src="https://github.com/user-attachments/assets/04c807a0-386f-45a7-9278-28800fc88d8f" /> <img width="200" height="200" alt="200" src="https://github.com/user-attachments/assets/04c807a0-386f-45a7-9278-28800fc88d8f" /> <img width="200" height="200" alt="200" src="https://github.com/user-attachments/assets/04c807a0-386f-45a7-9278-28800fc88d8f" />
